@@ -42,10 +42,6 @@ The foundation has moved to Squarespace. This reference exists to help whoever i
 - **Program accents:** Gold `#e89b17` (Career Pathway), Olive `#556b2f` (Academy), Cinnamon `#d2691e` (Eat n' Talk)
 - **Neutrals:** Cream `#faf5ee` background, Ink `#1a1a1a` text
 
-## Companion documents
-
-This reference is meant to be used alongside the **Word build guide** which contains every line of copy organized by page and section. The Word doc holds the words. This site holds the picture.
-
 ## Notes
 
 - All photos are placeholders. Real photos must be added before launch.
@@ -54,4 +50,4 @@ This reference is meant to be used alongside the **Word build guide** which cont
 
 ## License
 
-This reference is for the exclusive use of House of Bah Foundation and its implementer. Not for redistribution.
+This reference is for the exclusive use of HOBF. 
